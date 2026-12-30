@@ -20,8 +20,10 @@ We’ll acknowledge your report within 3 business days. If we confirm the issue,
 | Version | Craft CMS | Supported |
 | ------- | --------- | --------- |
 | 5.x     | 5         | ✅ |
-| 4.x     | 4         | Security fixes only |
+| 4.x     | 4         | Security fixes only, until March 31, 2027 |
 | 3.x and earlier | 3 and earlier | ❌ |
+
+After March 31, 2027, Link Vault 4 will no longer receive updates of any kind. Craft 4 itself [reached end of life on April 30, 2026](https://craftcms.com/knowledge-base/supported-versions), so sites still using it should plan to upgrade to Craft 5 and Link Vault 5.
 
 Fixes are released for the latest version in each supported series, so you may need to update to the latest release to get one.
 
